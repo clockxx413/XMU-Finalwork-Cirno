@@ -1,4 +1,47 @@
-[12344:27068:0511/211647.546:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[12344:27068:0511/211647.584:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[27704:4632:0511/211656.114:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-EF9734112225E6917000BB2F935D5F62 will be ignored
-[12344:27068:0511/212532.748:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[38892:46336:0521/233427.837:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[38892:46336:0521/233428.027:ERROR:os_crypt_win.cc(100)] Failed to decrypt: 该项不适于在指定状态下使用。 (0x8009000B)
+[38892:46336:0521/233428.239:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[38892:5300:0521/233434.182:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\30943\Desktop\XMU-Finalwork-Cirno\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\30943\Desktop\XMU-Finalwork-Cirno\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[38892:5300:0521/233434.184:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\30943\Desktop\XMU-Finalwork-Cirno\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\30943\Desktop\XMU-Finalwork-Cirno\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[38892:5300:0521/233434.186:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\30943\Desktop\XMU-Finalwork-Cirno\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\30943\Desktop\XMU-Finalwork-Cirno\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[38892:5300:0521/233434.188:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\30943\Desktop\XMU-Finalwork-Cirno\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\30943\Desktop\XMU-Finalwork-Cirno\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[38892:5300:0521/233434.743:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[38892:5300:0521/233434.751:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[39476:38824:0521/233435.369:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-2C6BB08E6B4B92266F65669FD51AD346 will be ignored
+[15592:8112:0521/233435.446:ERROR:backend_impl.cc(989)] Critical error found -8
+[15592:8112:0521/233435.446:ERROR:entry_impl.cc(1029)] No file for c1030092
+[15592:8112:0521/233435.446:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233436.550:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233436.550:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233436.550:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233437.736:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233437.736:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233437.736:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233437.798:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233437.798:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233437.798:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.046:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.046:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.046:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233438.094:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233440.146:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233440.146:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233440.146:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233440.407:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233440.407:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233440.407:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233440.456:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233440.456:WARNING:storage_block-inl.h(138)] Failed data load.
+[15592:8112:0521/233440.456:WARNING:storage_block-inl.h(138)] Failed data load.
+[38892:46336:0521/235245.276:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
